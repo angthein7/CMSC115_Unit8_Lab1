@@ -1,0 +1,117 @@
+# Lab Reflection: Git Version Control + Debugging (BuggyProgram)
+
+## Student Name
+
+Ang Thein
+
+## GitHub Repository URL
+
+Add your GitHub repository URL after creating the repository.
+
+---
+
+# Commit 1: Initial Commit
+
+## What did you include in this commit?
+
+- I included the BuggyProgram.java file, the three JUnit test classes, and the README.md file.
+
+## What was the purpose of this commit?
+
+- The purpose was to save the original starter project so I had a starting point to track my debugging changes.
+
+---
+
+# Commit 2: Task 1 (getGrade)
+
+## Which tests in Task1Test were failing before your fix?
+
+- The tests checking the expected performance levels for scores above 90 and between 81 and 90 failed.
+
+## What was the issue in the code?
+
+- The return labels for the highest and middle score categories were reversed.
+
+## What change did you make to fix it?
+
+- I corrected the return statements so scores above 90 return "Exceeds" and scores above 80 through 90 return "Meets".
+
+## How did the tests help guide your fix?
+
+- The tests showed that the method was returning the wrong category for certain scores. They helped me identify which conditions needed correction.
+
+---
+
+# Commit 3: Task 2 (sumEvenNumbers)
+
+## Which tests in Task2Test were failing before your fix?
+
+- The tests for arrays containing even numbers, arrays without even numbers, empty arrays, and negative even numbers helped check the method's behavior.
+
+## What was the issue in the code?
+
+- The sum started at 1 instead of 0, and the loop condition allowed the index to go beyond the last array element.
+
+## What change did you make to fix it?
+
+- I changed the starting sum to 0 and changed the loop condition from i <= values.length to i < values.length.
+
+## How did the tests help guide your fix?
+
+- The tests helped identify the incorrect starting value and verified that the method handled different arrays without going outside the array boundaries.
+
+---
+
+# Commit 4: Task 3 (sumRange)
+
+## Which tests in Task3Test were failing before your fix?
+
+- None of the tests we created failed. The method passed the tests for positive numbers, negative numbers, a single number, and a range including zero.
+
+## What was the issue in the code?
+
+- We did not identify a logical issue in the current sumRange method based on the available tests.
+
+## What change did you make to fix it?
+
+- No code change was necessary based on the tests we ran. The method already added the numbers from start through end, including both endpoints.
+
+## How did the tests help guide your fix?
+
+- The tests helped verify that the method calculated the expected sums for several different ranges.
+
+---
+
+# Overall Reflection
+
+## Which task was the easiest to fix? Why?
+
+- Task 1 was the easiest because the problem was caused by two return labels being reversed. Once I identified the issue, the correction was straightforward.
+
+## Which task was the most difficult? Why?
+
+- Task 2 was the most difficult because it involved understanding array indexes, loop conditions, and how an incorrect index can cause an error.
+
+## How did Git help you track your progress through the debugging process?
+
+- Git helped me save changes and keep a history of the work completed on each task. It also made it easier to review previous versions of my code.
+
+## Why is it important to make small, frequent commits when debugging code?
+
+- Small commits make it easier to identify which changes fixed a problem. They also make it easier to undo a change if something goes wrong.
+
+## What did you learn about using JUnit tests to guide debugging?
+
+- I learned that JUnit tests can help identify problems in individual methods and verify that changes produce the expected results. Testing different inputs also helps catch errors that might not appear with only one example.
+
+---
+
+# Commit 5: Final Reflection
+
+## What did you complete or update before making this final commit?
+
+- I completed the debugging tasks, ran the JUnit tests, and updated the README with my explanations and reflections.
+
+## Why is it useful to document your work after completing a programming task?
+
+- Documentation explains what was changed and why. It also helps other developers understand the project and makes it easier to maintain or troubleshoot the code later.
