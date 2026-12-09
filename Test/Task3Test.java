@@ -1,4 +1,3 @@
-
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
@@ -22,5 +21,10 @@ public class Task3Test {
     @Test
     public void testRangeIncludingZero() {
         assertEquals(0, BuggyProgram.sumRange(-2, 2));
+    }
+
+    @Test
+    public void testStartGreaterThanEnd() {
+        assertEquals(0, BuggyProgram.sumRange(5, 1));
     }
 }
