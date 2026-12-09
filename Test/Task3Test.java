@@ -25,6 +25,6 @@ public class Task3Test {
 
     @Test
     public void testStartGreaterThanEnd() {
-        assertEquals(0, BuggyProgram.sumRange(5, 1));
+        assertEquals(15, BuggyProgram.sumRange(5, 1));
     }
 }

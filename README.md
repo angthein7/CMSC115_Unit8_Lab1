@@ -26,19 +26,19 @@ https://github.com/angthein7/CMSC115_Unit8_Lab1
 
 ## Which tests in Task1Test were failing before your fix?
 
-- The tests checking the expected performance levels for scores above 90 and between 81 and 90 failed.
+- Both initial JUnit tests failed. Later, the zyBooks grading tests also identified an issue with the boundary values.
 
 ## What was the issue in the code?
 
-- The return labels for the highest and middle score categories were reversed.
+- The performance labels "Exceeds" and "Meets" were reversed. The comparison operators also excluded the exact boundary scores of 90 and 80.
 
 ## What change did you make to fix it?
 
-- I corrected the return statements so scores above 90 return "Exceeds" and scores above 80 through 90 return "Meets".
+- I corrected the performance labels and changed the comparison operators from greater than (>) to greater than or equal to (>=). Scores of 90 or higher now return "Exceeds," scores from 80 to 89 return "Meets," and scores below 80 return "Does Not Meet."
 
 ## How did the tests help guide your fix?
 
-- The tests showed that the method was returning the wrong category for certain scores. They helped me identify which conditions needed correction.
+- The JUnit tests helped me identify the incorrect performance labels. The zyBooks grading tests helped me discover the remaining boundary issue. I updated my code and JUnit tests and verified the corrected behavior.
 
 ---
 
@@ -66,15 +66,17 @@ https://github.com/angthein7/CMSC115_Unit8_Lab1
 
 ## Which tests in Task3Test were failing before your fix?
 
-- None of the four original tests we created failed. I added a fifth test to check what happens when the starting number is greater than the ending number. All five tests passed.
+- My initial custom JUnit tests passed. However, the zyBooks grading test called testSumRangeReverseOrder failed because the method returned 0 instead of 15 when the starting number was greater than the ending number.
 
 ## What was the issue in the code?
 
-- No logical issues were identified based on the tests I performed. The method correctly calculates the sum of integers within an inclusive range.
+- The original loop assumed that the starting number was always less than or equal to the ending number. When the numbers were entered in reverse order, the loop did not execute.
+
+
 
 ## What change did you make to fix it?
 
-- No changes to the sumRange method were necessary based on my tests. Instead, I added another JUnit test to verify an additional boundary condition.
+- I added an if statement to check whether the starting number was greater than the ending number. If so, I used a temporary variable to swap the two values before executing the loop.
 
 ## How did the tests help guide your fix?
 
@@ -102,7 +104,7 @@ https://github.com/angthein7/CMSC115_Unit8_Lab1
 
 ## What did you learn about using JUnit tests to guide debugging?
 
-- I learned that JUnit tests can help identify problems in individual methods and verify that changes produce the expected results. Testing different inputs also helps catch errors that might not appear with only one example.
+- - I learned that JUnit tests help identify logical errors and verify that corrections work as expected. I also learned that passing my own tests does not necessarily mean the program is completely correct. The zyBooks grading tests revealed additional issues involving grade boundaries and reversed ranges. This experience taught me the importance of testing boundary values, considering different input conditions, and verifying expected behavior before completing a programming task.
 
 ---
 
