@@ -6,7 +6,7 @@ Ang Thein
 
 ## GitHub Repository URL
 
-Add your GitHub repository URL after creating the repository.
+https://github.com/angthein7/CMSC115_Unit8_Lab1
 
 ---
 
@@ -66,19 +66,19 @@ Add your GitHub repository URL after creating the repository.
 
 ## Which tests in Task3Test were failing before your fix?
 
-- None of the tests we created failed. The method passed the tests for positive numbers, negative numbers, a single number, and a range including zero.
+- None of the four original tests we created failed. I added a fifth test to check what happens when the starting number is greater than the ending number. All five tests passed.
 
 ## What was the issue in the code?
 
-- We did not identify a logical issue in the current sumRange method based on the available tests.
+- No logical issues were identified based on the tests I performed. The method correctly calculates the sum of integers within an inclusive range.
 
 ## What change did you make to fix it?
 
-- No code change was necessary based on the tests we ran. The method already added the numbers from start through end, including both endpoints.
+- No changes to the sumRange method were necessary based on my tests. Instead, I added another JUnit test to verify an additional boundary condition.
 
 ## How did the tests help guide your fix?
 
-- The tests helped verify that the method calculated the expected sums for several different ranges.
+- The tests helped me verify positive ranges, negative ranges, single-number ranges, ranges containing zero, and reversed ranges. I learned that testing boundary conditions is important and that working code should not be changed unnecessarily.
 
 ---
 
